@@ -13,6 +13,7 @@ vim.keymap.set('n', '<leader>e', function()
 end, { desc = 'NeoTree toggle', silent = true })
 require('neo-tree').setup {
   filesystem = {
+    follow_current_file = { enabled = true, leave_dirs_open = true },
     window = {
       mappings = {
         ['<leader>e'] = 'close_window',
